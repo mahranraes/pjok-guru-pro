@@ -1,0 +1,24 @@
+{
+  "name": "pjok-guru-pro",
+  "version": "1.0.0",
+  "description": "PJOK Guru Pro — aplikasi perangkat ajar & administrasi guru PJOK. Dikembangkan oleh MHRN.",
+  "private": true,
+  "scripts": {
+    "prepare-www": "mkdir -p www/lib && cp node_modules/html2pdf.js/dist/html2pdf.bundle.min.js www/lib/",
+    "android:add": "npx cap add android",
+    "android:sync": "npm run prepare-www && npx cap sync android",
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
+    "android:icons": "npx capacitor-assets generate --android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/filesystem": "^7.0.0",
+    "@capacitor/share": "^7.0.0",
+    "html2pdf.js": "^0.10.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/assets": "^3.0.5"
+  }
+}

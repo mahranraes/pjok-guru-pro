@@ -1,0 +1,12 @@
+{
+  "appId": "id.mhrn.pjokguru",
+  "appName": "PJOK Guru Pro",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#07121f",
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}
