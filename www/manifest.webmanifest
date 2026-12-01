@@ -1,0 +1,1 @@
+{"name": "PJOK Guru Pro — MHRN", "short_name": "PJOK Guru", "start_url": "./index.html", "display": "standalone", "orientation": "portrait", "background_color": "#07121f", "theme_color": "#07121f", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
